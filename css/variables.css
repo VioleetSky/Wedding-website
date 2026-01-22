@@ -1,0 +1,53 @@
+:root{
+    /*COLOR FOR BACKGROUND*/
+    --background-1: #FFFFFF;
+    --background-2: #000000;
+    --background-3: #7D7662;
+    --background-4: #EEEEEB;
+    --background-5: #E1DBCB;
+    --background-6: rgba(68, 66, 62, 0.8);
+
+    /*COLOR FOR ACCENT*/
+    --paragraph-1: #000000;
+    --paragraph-2: #FFFFFF;
+
+    /*COLOR FOR ACCENT*/
+    --accent-1: #49463E;
+    --accent-2: #F2F2F0;
+
+    /*FONT-DESKTOP*/
+    --header-1-desktop: 400 144px/117% "Aboreto", system-ui;
+    --header-2-desktop: 400 50px/120% "Marcellus", serif;
+    --header-3-desktop: 400 32px/120% "EB Garamond", serif;
+    --header-4-desktop: 400 32px/110% "Aboreto", system-ui;
+    --header-5-desktop: 500 28px/120% "EB Garamond", serif;
+
+    --paragraph-1-desktop: 400 32px/120% "EB Garamond", serif;
+    --paragraph-2-desktop: 400 28px/120% "EB Garamond", serif;
+
+    /*FONT-TABLET*/
+    --header-1-tablet: 400 94px/117% "Aboreto", system-ui;
+    --header-2-tablet: 400 50px/120% "Marcellus", serif;
+    --header-3-tablet: 400 32px/120% "EB Garamond", serif;
+    --header-4-tablet: 400 28px/110% "Aboreto", system-ui;
+    --header-5-tablet: 500 24px/120% "EB Garamond", serif;
+
+    --paragraph-1-tablet: 400 28px/120% "EB Garamond", serif;
+    --paragraph-2-tablet: 400 24px/120% "EB Garamond", serif;
+
+    /*FONT-MOBILE*/
+    --header-1-mobile: 400 42px/117% "Aboreto", system-ui;
+    --header-2-mobile: 400 40px/120% "Marcellus", serif;
+    --header-3-mobile: 400 32px/120% "EB Garamond", serif;
+    --header-4-mobile: 400 24px/110% "Aboreto", system-ui;
+    --header-5-mobile: 500 22px/120% "EB Garamond", serif;
+
+    --paragraph-1-mobile: 400 26px/120% "EB Garamond", serif;
+    --paragraph-2-mobile: 400 22px/120% "EB Garamond", serif;
+
+
+    --link: 400 14px/120% "Geist", sans-serif;
+    --button: 400 16px/120% "Avenir", system-ui;
+    --caption: 400 14px/120% "Cormorant Garamond", serif;
+
+}

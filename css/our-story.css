@@ -1,0 +1,120 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.main{
+   padding: 186px 0 96px 0;
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main__one_picture{
+    max-width: 479px;
+    max-height: 579px;
+    margin: 0 auto;
+}
+.main__one_picture-image{
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    transform: rotateZ(2.73deg) scale(1);
+}
+.main__section_text{
+    padding-top: 50px;
+}
+.main__section_text-h4{
+    color: var(--paragraph-1);
+    font: var(--header-4-desktop);
+    text-transform: uppercase;
+    text-align: center;
+}
+.main__section_text-p{
+    color: var(--paragraph-1);
+    font: var(--paragraph-1-desktop);
+    padding: 48px 104px;
+}
+.main__two_pictures{
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 48px 0 250px 0;
+}
+.two_pictures__image-first{
+    max-width: 343px;
+    max-height: 542px;
+    border-radius: 10px;
+    transform: rotateZ(-2.4deg);
+}
+.two_pictures__image-second{
+    max-width: 379px;
+    max-height: 463px;
+    border-radius: 3px;
+    transform: rotateZ(5.37deg);
+    position: absolute;
+    top: 370px;
+    left: 190px;
+}
+.main__button{
+    min-width: 511px;
+    min-height: 68px;
+    border-radius: 500px;
+    background-color: var(--background-3);
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--paragraph-2);
+    margin: 0 auto;
+    font: var(--button);
+}
+.main__button:hover{
+    background-color: var(--accent-1);
+}
+
+@media (max-width: 1279px) and (min-width: 800px) {
+    .main__section_text-h4{
+    font: var(--header-4-tablet);
+     }
+    .main__section_text-p{
+        font: var(--paragraph-1-tablet);
+    }
+    .two_pictures__image-second{
+        left: 150px;
+        top: 350px;
+    }
+
+}
+@media (max-width: 799px) and (min-width: 1px) {
+    .main__one_picture{
+        max-width: 300px;
+        max-height: 362px;
+    }
+    .main__section_text-h4{
+        font: var(--header-4-mobile);
+    }
+    .main__section_text-p{
+        font: var(--paragraph-1-mobile);
+        padding: 48px 28px 24px 28px;
+    }
+    .main__two_pictures{
+        padding: 0 0 150px 0;
+    }
+    .two_pictures__image-first{
+        max-width: 237px;
+        max-height: 375px;
+    }
+    .two_pictures__image-second{
+        max-width: 260px;
+        max-height: 320px;
+        left: -20px;
+        top: 250px;
+    }
+    .main__button{
+        min-width: 300px;
+        min-height: 68px;
+    }
+}

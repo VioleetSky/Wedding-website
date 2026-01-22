@@ -1,0 +1,108 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+button{
+    all: unset;
+    cursor: pointer;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 48px;
+    background-color: var(--background-6);
+    position: fixed;
+    top: 0;
+    z-index: 10;
+    width: 100%;
+}
+.header__icon{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.header__icon-span-black{
+    display: none;
+}
+.header__icon-p{
+    color: var(--paragraph-2);
+    font: var(--caption);
+}
+.header__buttons{
+    display: flex;
+    align-items: center;
+    gap: 63px;
+}
+.header__button{
+    text-transform: uppercase;
+    text-decoration: underline;
+    font: var(--link);
+    color: var(--paragraph-2);
+}
+.header__button-menu{
+    display: none;
+}
+.burger-menu {
+    position: fixed;
+    top: 64px; /* висота хедера */
+    right: 0;
+    width: 100%;
+    height: calc(100vh - 64px);
+    background-color: var(--background-4);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 9;
+}
+
+/* Активний стан */
+.burger-menu.active {
+    transform: translateX(0);
+}
+
+/* Навігація */
+.burger-menu__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding-top: 40px;
+}
+
+.burger-menu__nav a {
+    font: var(--link);
+    text-transform: uppercase;
+    color: var(--paragraph-1);
+}
+
+@media (max-width: 799px) and (min-width: 1px) {
+    .header{
+        background-color: var(--background-4);
+        padding: 16px 5px;
+    }
+    .header__icon{
+        gap: 10px;
+    }
+    .header__icon-span{
+        display: none;
+    }
+    .header__buttons{
+        gap: 3px;
+    }
+    .header__icon-span-black{
+        display: block;
+    }
+    .header__icon-p{
+        color: var(--paragraph-1);
+    }
+    .header__button-menu{
+        display: block;
+        color: var(--background-2);
+        font: var(--link);
+        text-transform: uppercase;
+    }
+}
